@@ -25,8 +25,7 @@ Dağınık tablo ve listelerde tutulan icra takip kayıtlarını tek bir ilişki
 ```text
 IcraTakipDB/
 ├── README.md
-├── IcraTakipDB/
-│   └── IcraTakipDB.sql                 # Tek parça tam kurulum, düzenleme ve rapor sorguları (1–26)
+├── IcraTakipDB.sql                     # Tek parça tam kurulum, düzenleme ve rapor sorguları (1–26)
 └── SQL Sorguları/
     ├── 1. Veritabanı Oluşturma.sql ... 8. Örnek Verileri Ekleme.sql
     ├── 9. Sütun Ekleme ve Silme.sql ... 12. Geçici Tablo Oluşturma Ad Değiştirme ve Silme.sql
@@ -36,7 +35,7 @@ IcraTakipDB/
 
 ## Kurulum ve Çalıştırma (MySQL 8.0 / MySQL Workbench)
 
-**Tek seferde çalıştırma:** `IcraTakipDB/IcraTakipDB.sql` dosyasını çalıştırarak veritabanı kurulumunu, 58 örnek kaydı, geri alınabilir düzenleme testlerini ve 14 rapor sorgusunu sırayla tek hamlede çalıştırabilirsiniz.
+**Tek seferde çalıştırma:** `IcraTakipDB.sql` dosyasını çalıştırarak veritabanı kurulumunu, 58 örnek kaydı, geri alınabilir düzenleme testlerini ve 14 rapor sorgusunu sırayla tek hamlede çalıştırabilirsiniz.
 
 **Adım adım çalıştırma (`SQL Sorguları/`):**
 1. `1` – `8` numaralı dosyaları sırasıyla çalıştırarak veritabanını, 6 tabloyu ve 58 örnek kaydı oluşturun.
